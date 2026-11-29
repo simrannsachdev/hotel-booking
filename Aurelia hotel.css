@@ -1,0 +1,24 @@
+*{
+    box-sizing:border-box;
+}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+header a{
+
+}
+
+#Home{
+    position:relative;
+} 
+#Home img{
+    width:100%;
+    background-color:rgba(0,0,0, 0.60) ;
+    z-index:0;
+}
+#text{
+   position:absolute;
+  top:40px; 
+}
